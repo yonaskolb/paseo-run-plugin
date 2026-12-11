@@ -1,0 +1,9 @@
+{
+  "id": "paseo-run-plugin",
+  "name": "Run script",
+  "description": "A one-tap run button for the last-used workspace script",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.20.2"
+  }
+}
