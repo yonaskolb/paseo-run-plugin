@@ -9,9 +9,3 @@ export const startScriptRpc = defineRpc({
   input: scriptTarget,
   output: z.object({}),
 });
-
-export const stopScriptRpc = defineRpc({
-  name: "script.stop",
-  input: scriptTarget,
-  output: z.object({}),
-});

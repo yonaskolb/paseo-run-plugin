@@ -6,11 +6,11 @@ import { execCommand } from "@getpaseo/plugin/server";
 const CLI_CANDIDATES = ["paseo", "/Applications/Paseo.app/Contents/Resources/bin/paseo"];
 
 /**
- * Starts and stops scripts through `paseo script`, the same supervised launcher as the app's
+ * Starts scripts through `paseo script`, the same supervised launcher as the app's
  * Scripts menu: the run shows there, its terminal can be opened later, and the app adds no tab
  * for it (it only does that for scripts started from its own menu).
  */
-export async function paseoScript(verb: "start" | "stop", workspaceId: string, scriptName: string) {
+export async function paseoScript(verb: "start", workspaceId: string, scriptName: string) {
   const args = ["script", verb, scriptName, "--workspace", workspaceId, "--json"];
   let lastError: unknown;
   for (const command of CLI_CANDIDATES) {
